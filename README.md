@@ -18,7 +18,9 @@ npm run build
 npx serve out
 ```
 
-When deploying under a subpath (such as GitHub Pages `/merlin`), set `NEXT_PUBLIC_BASE_PATH=/merlin` at build time (configured automatically in `.github/workflows/deploy.yml`).
+GitHub Pages is published at [https://merlin.genisisiq.com](https://merlin.genisisiq.com). The custom domain is recorded in `public/CNAME`, and `.github/workflows/deploy.yml` automatically uses the Pages base path (empty for this custom domain).
+
+When deploying under a subpath instead, set `NEXT_PUBLIC_BASE_PATH` to that subpath at build time.
 
 ## Controls
 
